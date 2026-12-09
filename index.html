@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parham | دانلود آسمان‌یار</title>
+<meta name="description" content="Parham؛ نرم‌افزارهای اندروید پرهام کمندلو. دانلود آسمان‌یار، دستیار هوشمند درس پیام‌های آسمان.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--tx:#0d0d0d;--mu:#777;--g:#ebebeb;--k:#0e0e0e;--y:#f7d500;--b:#58c8f9;--gr:#5df07a;--p:#f770b4}
+@media(prefers-color-scheme:dark){:root{--bg:#0b0b0b;--tx:#f5f5f5;--mu:#999;--g:#1d1d1d;--k:#1d1d1d}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+a{color:inherit;text-decoration:none}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 16px}
+.mark{direction:ltr;margin:0;font-size:clamp(3.4rem,15vw,6.4rem);font-weight:900;line-height:1.2;letter-spacing:-.02em;display:flex;align-items:baseline;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.w{display:inline-block;transition:transform .4s}.mark:hover .w{transform:skewX(-6deg) scale(1.03)}
+.dot{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:currentColor;margin-inline-end:.05em;box-sizing:border-box;animation:mp 8s infinite cubic-bezier(.6,0,.3,1)}
+@keyframes mp{0%,18%{width:.17em;height:.17em;border-radius:50%;background:currentColor;border:0 solid currentColor;transform:none}
+ 26%,42%{width:.34em;height:.34em;background:transparent;border:.07em solid currentColor;border-radius:50%}
+ 52%,66%{width:.36em;height:.13em;background:currentColor;border:0;border-radius:99px}
+ 76%,90%{width:.15em;height:.15em;background:currentColor;border-radius:50%;transform:translateY(-.55em)}
+ 100%{width:.17em;height:.17em;transform:none}}
+.sub{margin:6px 0 0;color:var(--mu);font-size:.85rem;animation:up .9s .12s both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+#grid{display:grid;gap:8px;width:min(440px,100%);margin-top:28px;border-radius:24px;transition:background .5s,padding .5s;animation:up .9s .24s both}
+.c{position:relative;transform-origin:0 0;border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;min-height:118px;background:var(--g);color:var(--tx);overflow:hidden;transition:background .55s,color .55s,border-radius .55s}
+a.c{cursor:pointer}a.c:hover{filter:brightness(.96)}
+.tx{display:flex;flex-direction:column}
+.t{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.74rem;font-weight:600}.t svg{font-size:15px}
+.dsc,.btn,.slw{display:none}
+.v{font-size:1.9rem;font-weight:800;line-height:1.3;transition:opacity .3s,transform .3s}.v small{font-size:.7rem;font-weight:500;margin-inline-end:4px}.v.o{opacity:0;transform:translateY(8px)}
+.btn{align-items:center;gap:6px;background:#fff;color:#000;border-radius:99px;padding:4px 14px;font-size:.7rem;font-weight:600;margin-inline-start:auto;white-space:nowrap}
+.btn svg{font-size:12px}
+.list{background:var(--k);padding:4px;gap:0}
+.list .c{flex-direction:row;align-items:center;min-height:64px;background:transparent;color:#fff;border-radius:18px}
+.list .c2{background:var(--y);color:#000;order:0}.list .c2 .btn{background:#000;color:#fff}
+.list .c1{order:1}.list .c3{order:2}.list .c4{order:3}
+.list .t{font-size:.85rem}.list .t svg{display:none}
+.list .dsc{display:block;font-size:.65rem;opacity:.6;font-weight:400;line-height:1.5}
+.list .btn{display:inline-flex}.list .v{display:none}
+.tiles,.color,.tall{grid-template-columns:1fr 1fr}
+.color .c1{background:var(--b);color:#000}.color .c2,.tall .c2,.tiles .c2{background:var(--y);color:#000}
+.color .c3{background:var(--gr);color:#000}.color .c4{background:var(--p);color:#000}
+.tall .c{min-height:80px}.tall .c2{grid-row:1/4;grid-column:1;min-height:0}
+.tall .c1{grid-column:2}.tall .c3{grid-column:2}.tall .c4{grid-column:2}
+.tall .c2 .slw{display:block;margin:6px 0}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-bottom:10px}
+.dots i{aspect-ratio:1;border-radius:50%;background:#0002;transition:background .25s,transform .25s}.dots i.on{background:#000;transform:scale(1.1)}
+input[type=range]{width:100%;appearance:none;height:3px;background:#0003;border-radius:9px;outline:0;direction:ltr}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:26px;height:16px;border-radius:9px;background:#000;cursor:pointer}
+input[type=range]::-moz-range-thumb{width:26px;height:16px;border:0;border-radius:9px;background:#000}
+.sw{display:flex;gap:8px;margin-top:16px;animation:up .9s .4s both}
+.sw button{width:8px;height:8px;border-radius:99px;border:0;background:var(--g);cursor:pointer;padding:0;transition:width .3s,background .3s}.sw button.on{width:24px;background:var(--tx)}
+.hint{margin-top:18px;color:var(--mu);font-size:.78rem;display:flex;gap:6px;align-items:center;animation:up .9s .5s both}
+.hint svg{animation:bn 1.6s infinite}@keyframes bn{50%{transform:translateY(5px)}}
+section{max-width:760px;margin:auto;padding:70px 18px 10px}
+h2{font-size:1.7rem;font-weight:900;margin:0 0 6px;letter-spacing:-.01em}.lead{color:var(--mu);margin:0 0 28px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.f{background:var(--g);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:flex-start;transition:background .3s,transform .3s}
+.f:hover{background:var(--y);color:#000;transform:translateY(-4px)}
+.f svg{font-size:22px;margin-top:3px}.f b{display:block;font-size:.95rem}.f span{font-size:.8rem;color:var(--mu)}.f:hover span{color:#000a}
+.shots{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.shots img{height:360px;width:auto;border-radius:22px;scroll-snap-align:start;flex:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.ab{background:var(--y);color:#000;border-radius:22px;padding:26px}.ab p{margin:8px 0 0;max-width:560px}
+footer{text-align:center;color:var(--mu);font-size:.8rem;padding:50px 16px 40px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="dn" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="ar" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="sl" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+<symbol id="st" viewBox="0 0 24 24"><path d="M12 3l2.2 6.3L21 12l-6.8 2.7L12 21l-2.2-6.3L3 12l6.8-2.7z"/></symbol>
+<symbol id="wo" viewBox="0 0 24 24"><path d="M2 2l20 20M8.5 16.5a5 5 0 017 0M2 8.8a15 15 0 014.2-2.6M10.7 5.1A15 15 0 0122 8.8M5 12.9a10 10 0 015.2-2.6M16.9 11.4a10 10 0 012.1 1.5M12 20h.01"/></symbol>
+<symbol id="ms" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></symbol>
+<symbol id="ck" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 14l2 2 4-4"/></symbol>
+<symbol id="rf" viewBox="0 0 24 24"><path d="M20 11a8 8 0 00-14-4L4 9M4 4v5h5M4 13a8 8 0 0014 4l2-2M20 20v-5h-5"/></symbol>
+<symbol id="pc" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+<symbol id="fl" viewBox="0 0 24 24"><path d="M12 3c1 4 5 5.5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 .3 1.5 1 2 1.5 2 0-3-.5-5 1.5-8z"/></symbol>
+<symbol id="mc" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></symbol>
+<symbol id="fi" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8zM14 3v5h5M9 13h6M9 17h6"/></symbol>
+<symbol id="mn" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></symbol>
+<symbol id="us" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></symbol>
+</defs></svg>
+
+<main class="hero">
+  <h1 class="mark"><span class="w">Parham</span><i class="dot"></i></h1>
+  <p class="sub">نرم‌افزارهای اندروید، ساخته‌شده توسط پرهام کمندلو.</p>
+
+  <div id="grid" class="list">
+    <div class="c c2"><div class="tx"><div class="t"><span>آزمونت را بساز</span><svg class="i"><use href="#sl"/></svg></div><div class="dsc">درس، تعداد سوال و نوع پاسخ را خودت انتخاب کن</div></div>
+      <span class="btn">شروع <svg class="i"><use href="#ar"/></svg></span>
+      <div class="slw"><div class="dots" id="dots"></div><input type="range" id="rg" min="5" max="20" step="5" value="10" aria-label="تعداد سوال"></div>
+      <div class="v"><small>از</small><span id="qn">۱۰</span> <small>سوال</small></div></div>
+    <a class="c c1" href="apps/asman-yar.apk" download><div class="tx"><div class="t"><span>دانلود آسمان‌یار</span><svg class="i"><use href="#dn"/></svg></div><div class="dsc">فایل نصب اندروید · نسخه ۱</div></div>
+      <span class="btn">دانلود <svg class="i"><use href="#dn"/></svg></span><div class="v" data-v='["۳۴ مگابایت","فایل APK","اندروید"]'>۳۴ مگابایت</div></a>
+    <a class="c c3" href="#features"><div class="tx"><div class="t"><span>امکانات</span><svg class="i"><use href="#st"/></svg></div><div class="dsc">۶۰۰۰ سوال، آزمون و مرور هوشمند</div></div>
+      <span class="btn">مشاهده <svg class="i"><use href="#ar"/></svg></span><div class="v" data-v='["۶۰۰۰ سوال","آزمون هوشمند","مرور هوشمند","PDF و Word","روز پیاپی","حالت شب"]'>۶۰۰۰ سوال</div></a>
+    <a class="c c4" href="#about"><div class="tx"><div class="t"><span>بدون اینترنت</span><svg class="i"><use href="#wo"/></svg></div><div class="dsc">پیام‌های آسمان، پایه هفتم تا نهم</div></div>
+      <span class="btn">درباره <svg class="i"><use href="#ar"/></svg></span><div class="v" data-v='["آفلاین","هفتم تا نهم","پیام‌های آسمان"]'>آفلاین</div></a>
+  </div>
+  <div class="sw" id="sw"><button aria-label="چیدمان ۱"></button><button aria-label="چیدمان ۲"></button><button aria-label="چیدمان ۳"></button><button aria-label="چیدمان ۴"></button></div>
+  <div class="hint"><svg class="i"><use href="#dn"/></svg>آسمان‌یار؛ دستیار هوشمند درس پیام‌های آسمان</div>
+</main>
+
+<section id="features"><h2 class="rv">آسمان‌یار</h2>
+  <p class="lead rv">دستیار هوشمند درس «پیام‌های آسمان» برای پایه‌های هفتم تا نهم؛ بپرس، مرور کن، آزمون بده. بدون نیاز به اینترنت کار می‌کند.</p>
+  <div class="fg">
+    <div class="f rv"><svg class="i"><use href="#ms"/></svg><div><b>۶۰۰۰ سوال</b><span>پاسخ به سوال‌های ۱۵ درس، با نوشتن یا میکروفون</span></div></div>
+    <div class="f rv"><svg class="i"><use href="#ck"/></svg><div><b>آزمون هوشمند</b><span>درس، تعداد و نوع پاسخ را خودت تعیین می‌کنی</span></div></div>
+    <div class="f rv"><svg class="i"><use href="#rf"/></svg><div><b>مرور هوشمند</b><span>سوال‌های ضعیف زودتر تکرار می‌شوند</span></div></div>
+    <div class="f rv"><svg class="i"><use href="#pc"/></svg><div><b>درصد پاسخ درست</b><span>بعد از هر آزمون و هر مرور هوشمند</span></div></div>
+    <div class="f rv"><svg class="i"><use href="#fl"/></svg><div><b>روز پیاپی</b><span>چند روز پشت‌سرهم مرور کرده‌ای</span></div></div>
+    <div class="f rv"><svg class="i"><use href="#mc"/></svg><div><b>پشتیبانی از ویس</b><span>ویس بفرست و پاسخ‌ها را بشنو</span></div></div>
+    <div class="f rv"><svg class="i"><use href="#fi"/></svg><div><b>PDF و Word</b><span>خروجی قابل چاپ</span></div></div>
+    <div class="f rv"><svg class="i"><use href="#mn"/></svg><div><b>حالت روز و شب</b><span>برای هر ساعت از شبانه‌روز</span></div></div>
+  </div>
+</section>
+
+<section><h2 class="rv">تصاویر</h2><p class="lead rv">نگاهی به محیط برنامه.</p>
+  <div class="shots rv"><img src="images/screen4.jpg" alt="صفحه شروع" loading="lazy"><img src="images/screen3.jpg" alt="صفحه خانه" loading="lazy"><img src="images/screen2.jpg" alt="مرور هوشمند" loading="lazy"><img src="images/screen1.jpg" alt="ساخت آزمون" loading="lazy"></div>
+</section>
+
+<section id="about"><div class="ab rv"><svg class="i" style="font-size:26px"><use href="#us"/></svg><h2 style="margin-top:8px">درباره Parham</h2>
+  <p>این سایت جایی برای معرفی و دانلود نرم‌افزارهای ساخته‌شده توسط <b>پرهام کمندلو</b> است. زیر هر نرم‌افزار توضیحات آن آمده و با یک کلیک می‌توانید فایل نصب را بگیرید. نرم‌افزارهای جدید به‌زودی اضافه می‌شوند.</p></div></section>
+<footer>© Parham — سازنده: پرهام کمندلو</footer>
+
+<script>
+// آدرس فایل APK: بعد از آپلود در GitHub Releases، این آدرس را با لینک Release جایگزین کنید.
+var APK='apps/asman-yar.apk';
+document.querySelectorAll('a[download]').forEach(function(a){a.href=APK});
+var g=document.getElementById('grid'),cs=[].slice.call(g.children),L=['list','tiles','color','tall'],k=0,hold=false,tm=[];
+var fa=function(n){return n.toLocaleString('fa-IR',{useGrouping:false})};
+var dots=document.getElementById('dots'),rg=document.getElementById('rg'),qn=document.getElementById('qn'),sw=[].slice.call(document.querySelectorAll('#sw button'));
+for(var i=0;i<20;i++)dots.appendChild(document.createElement('i'));
+function sv(v){qn.textContent=fa(+v);rg.value=v;[].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i<v)})}
+rg.oninput=function(){hold=true;tm.forEach(clearTimeout);sv(rg.value)};sv(10);
+function rot(){document.querySelectorAll('.v[data-v]').forEach(function(e){var a=JSON.parse(e.dataset.v),n=((+e.dataset.i||0)+1)%a.length;e.classList.add('o');setTimeout(function(){e.textContent=a[n];e.dataset.i=n;e.classList.remove('o')},300)})}
+function go(n,man){var f=cs.map(function(c){return c.getBoundingClientRect()});
+ g.className=L[n];k=n;sw.forEach(function(b,i){b.classList.toggle('on',i==n)});
+ cs.forEach(function(c,i){var a=f[i],b=c.getBoundingClientRect();if(!b.width)return;
+  c.animate([{transform:'translate('+(a.left-b.left)+'px,'+(a.top-b.top)+'px) scale('+a.width/b.width+','+a.height/b.height+')'},{transform:'none'}],{duration:700,easing:'cubic-bezier(.2,.8,.2,1)'})});
+ if(!man)rot();
+ tm.forEach(clearTimeout);if(n==3&&!hold){[5,10,15,20,15,10].forEach(function(v,i){tm.push(setTimeout(function(){sv(v)},500+i*450))})}}
+sw.forEach(function(b,i){b.onclick=function(){hold=true;go(i,1);clearTimeout(rs);rs=setTimeout(function(){hold=false},9000)}});var rs;
+g.addEventListener('pointerenter',function(){hold=true});g.addEventListener('pointerleave',function(){hold=false});
+go(0,1);setInterval(function(){if(!hold&&!document.hidden)go((k+1)%4)},3800);
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(e,i){e.style.transitionDelay=(i%4)*70+'ms';io.observe(e)});
+</script>
+</body>
+</html>
