@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parham | آسمان‌یار و پیام‌رسان نامه</title>
-<meta name="description" content="Parham؛ نرم‌افزارهای اندروید پرهام کمندلو. دانلود آسمان‌یار، دستیار هوشمند درس پیام‌های آسمان.">
+<title>Parham</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23f7d500%27%2F%3E%3Cpath%20d%3D%27M32%2011l5.8%2015.2L53%2032l-15.2%205.8L32%2053l-5.8-15.2L11%2032l15.2-5.8z%27%20fill%3D%27%230d0d0d%27%2F%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%23f7d500%27%2F%3E%3Cpath%20d%3D%27M32%2011l5.8%2015.2L53%2032l-15.2%205.8L32%2053l-5.8-15.2L11%2032l15.2-5.8z%27%20fill%3D%27%230d0d0d%27%2F%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#f7d500">
+<meta name="description" content="Parham؛ نرم‌افزارهای اندروید پرهام کمندلو: آسمان‌یار و پیام‌رسان نامه. دانلود، توضیحات و راه ارتباط.">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fff;--tx:#0d0d0d;--mu:#777;--g:#ebebeb;--k:#0e0e0e;--y:#f7d500;--b:#58c8f9;--gr:#5df07a;--p:#f770b4}
@@ -67,6 +70,24 @@ h2{font-size:1.7rem;font-weight:900;margin:0 0 6px;letter-spacing:-.01em}.lead{c
 .dlb{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--y);color:#000;font-weight:700;border-radius:99px;padding:10px 26px;transition:transform .3s}.dlb:hover{transform:translateY(-3px)}
 .appic{width:54px;height:54px;border-radius:16px;background:var(--y);color:#000;display:grid;place-items:center;font-size:26px;margin-bottom:10px}
 .bw{display:flex;flex-direction:column;align-items:center;margin:8px 0 6px}.bw .bento{animation:none;margin-top:0}
+html{scroll-padding-top:64px}
+.nv{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 18px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nv.sc{border-color:var(--g)}
+.nv .lg{direction:ltr;font-weight:900;font-size:1.25rem;display:flex;align-items:baseline;gap:1px}.nv .lg i{width:.28em;height:.28em;border-radius:50%;background:var(--y);display:inline-block}
+.nv div{display:flex;gap:4px}.nv div a{font-size:.8rem;font-weight:600;padding:5px 12px;border-radius:99px;color:var(--mu);transition:background .25s,color .25s}.nv div a:hover{background:var(--y);color:#000}
+@media(max-width:420px){.nv div a{padding:5px 8px;font-size:.74rem}}
+.hero{min-height:calc(100svh - 56px);background:radial-gradient(70% 45% at 50% 0%,#f7d50026,transparent)}
+section{padding-top:90px}
+section>.appic{box-shadow:0 8px 24px #f7d50055}
+.shots img{box-shadow:0 14px 34px #0002;transition:transform .35s,box-shadow .35s}.shots img:hover{transform:translateY(-6px);box-shadow:0 22px 44px #0003}
+.dlb{box-shadow:0 8px 22px #f7d50066}
+.ab{padding:30px}.ab h3{margin:22px 0 4px;font-size:1rem;font-weight:800}
+.ct{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.cb{display:inline-flex;align-items:center;gap:8px;background:#0d0d0d;color:#fff;border-radius:99px;padding:8px 8px 8px 18px;font-size:.9rem;font-weight:600;transition:transform .3s}.cb:hover{transform:translateY(-3px)}
+.cb span{direction:ltr;unicode-bidi:plaintext}
+.cb button{width:30px;height:30px;border-radius:50%;border:0;background:#fff2;color:#fff;display:grid;place-items:center;cursor:pointer;font-size:14px}.cb button:hover{background:#fff4}
+#toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,30px);background:#0d0d0d;color:#fff;padding:8px 20px;border-radius:99px;font-size:.85rem;opacity:0;pointer-events:none;transition:all .3s;z-index:60}#toast.on{opacity:1;transform:translate(-50%,0)}
+footer a{text-decoration:underline}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 .ab{background:var(--y);color:#000;border-radius:22px;padding:26px}.ab p{margin:8px 0 0;max-width:560px}
 footer{text-align:center;color:var(--mu);font-size:.8rem;padding:50px 16px 40px}
@@ -92,9 +113,12 @@ footer{text-align:center;color:var(--mu);font-size:.8rem;padding:50px 16px 40px}
 <symbol id="gp" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 20a6.5 6.5 0 00-3-5.5"/></symbol>
 <symbol id="tr" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
 <symbol id="ml" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+<symbol id="ph" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+<symbol id="cp" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
 </defs></svg>
 
-<main class="hero">
+<nav class="nv"><a class="lg" href="#top">Parham<i></i></a><div><a href="#features">آسمان‌یار</a><a href="#nameh">پیام‌رسان نامه</a><a href="#about">ارتباط</a></div></nav>
+<main class="hero" id="top">
   <h1 class="mark"><span class="w">Parham</span><i class="dot"></i></h1>
   <p class="sub">نرم‌افزارهای اندروید، ساخته‌شده توسط پرهام کمندلو.</p>
 
@@ -114,7 +138,7 @@ footer{text-align:center;color:var(--mu);font-size:.8rem;padding:50px 16px 40px}
   <div class="pills"><a href="#features"><svg class="i"><use href="#st"/></svg>آسمان‌یار</a><a href="#nameh"><svg class="i"><use href="#ml"/></svg>پیام‌رسان نامه</a></div>
 </main>
 
-<section id="features"><h2 class="rv">آسمان‌یار</h2>
+<section id="features"><div class="appic rv"><svg class="i"><use href="#st"/></svg></div><h2 class="rv">آسمان‌یار</h2>
   <p class="lead rv">دستیار هوشمند درس «پیام‌های آسمان» برای پایه‌های هفتم تا نهم؛ بپرس، مرور کن، آزمون بده. بدون نیاز به اینترنت کار می‌کند.</p>
   <div class="fg">
     <div class="f rv"><svg class="i"><use href="#ms"/></svg><div><b>۶۰۰۰ سوال</b><span>پاسخ به سوال‌های ۱۵ درس، با نوشتن یا میکروفون</span></div></div>
@@ -161,15 +185,21 @@ footer{text-align:center;color:var(--mu);font-size:.8rem;padding:50px 16px 40px}
 </section>
 
 <section id="about"><div class="ab rv"><svg class="i" style="font-size:26px"><use href="#us"/></svg><h2 style="margin-top:8px">درباره Parham</h2>
-  <p>این سایت جایی برای معرفی و دانلود نرم‌افزارهای ساخته‌شده توسط <b>پرهام کمندلو</b> است. زیر هر نرم‌افزار توضیحات آن آمده و با یک کلیک می‌توانید فایل نصب را بگیرید. نرم‌افزارهای جدید به‌زودی اضافه می‌شوند.</p></div></section>
-<footer>© Parham — سازنده: پرهام کمندلو</footer>
+  <p>Parham جایی برای معرفی و دانلود نرم‌افزارهای ساخته‌شده توسط <b>پرهام کمندلو</b> است. زیر هر نرم‌افزار توضیحات آن آمده و با یک کلیک می‌توانید فایل نصب را بگیرید. نرم‌افزارهای جدید به‌زودی اضافه می‌شوند.</p>
+  <h3>جهت ارتباط و همکاری</h3>
+  <div class="ct">
+    <div class="cb"><a href="mailto:parham1391km@gmail.com" style="display:flex;align-items:center;gap:8px"><svg class="i"><use href="#ml"/></svg><span>parham1391km@gmail.com</span></a><button type="button" data-copy="parham1391km@gmail.com" aria-label="کپی ایمیل"><svg class="i"><use href="#cp"/></svg></button></div>
+    <div class="cb"><a href="tel:09053769161" style="display:flex;align-items:center;gap:8px"><svg class="i"><use href="#ph"/></svg><span>۰۹۰۵۳۷۶۹۱۶۱</span></a><button type="button" data-copy="09053769161" aria-label="کپی شماره"><svg class="i"><use href="#cp"/></svg></button></div>
+  </div></div></section>
+<div id="toast">کپی شد</div>
+<footer>© Parham — سازنده: پرهام کمندلو · <a href="mailto:parham1391km@gmail.com">parham1391km@gmail.com</a></footer>
 
 <script>
 // آدرس فایل APK: بعد از آپلود در GitHub Releases، این آدرس را با لینک Release جایگزین کنید.
 var APK='https://github.com/parhamkamandloo75-oss/Parham/releases/download/v1/Aseman_yar.apk';
 document.querySelectorAll('a[download]').forEach(function(a){a.href=APK});
 // آدرس فایل APK پیام‌رسان نامه (بعد از آپلود در GitHub Releases آدرس را درست کنید)
-var APK2='https://github.com/parhamkamandloo75-oss/Parham/releases/download/v1/myapp-v1.0.0-1.apk';
+var APK2='https://github.com/parhamkamandloo75-oss/Parham/releases/download/v1/Payam.resan.nameh.apk';
 document.querySelectorAll('a[data-apk2]').forEach(function(a){a.href=APK2});
 var fa=function(n){return n.toLocaleString('fa-IR',{useGrouping:false})};
 function Grid(g){
@@ -193,6 +223,11 @@ function Grid(g){
 document.querySelectorAll('.bento').forEach(Grid);
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
 document.querySelectorAll('.rv').forEach(function(e,i){e.style.transitionDelay=(i%4)*70+'ms';io.observe(e)});
+
+var nv=document.querySelector('.nv');addEventListener('scroll',function(){nv.classList.toggle('sc',scrollY>10)},{passive:true});
+var tt=document.getElementById('toast');
+document.querySelectorAll('[data-copy]').forEach(function(b){b.onclick=function(){var t=b.dataset.copy;function ok(){tt.classList.add('on');setTimeout(function(){tt.classList.remove('on')},1500)}
+ try{navigator.clipboard.writeText(t).then(ok,ok)}catch(e){ok()}}});
 </script>
 </body>
 </html>
